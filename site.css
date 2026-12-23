@@ -185,6 +185,8 @@ details p { padding-bottom: 1rem; }
 .extras details .pick:last-child { margin-bottom: 0.875rem; border-radius: 0 0 var(--round) var(--round); }
 .extras details .pick:nth-child(2):last-child { border-radius: var(--round); }
 .order .pick, .form-page fieldset:not(:has(.inline)) .pick { align-items: flex-start; }
+/* The price of a work on its own is not in the text: every line would show two sums to those who read the page without styles. */
+.extras .alone[data-text]::before { content: attr(data-text); }
 .extras .alone { display: none; }
 form:has([name=program][value=only]:checked) .extras .with { display: none; }
 form:has([name=program][value=only]:checked) .extras .alone { display: inline; }
