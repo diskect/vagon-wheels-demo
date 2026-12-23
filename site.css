@@ -197,6 +197,13 @@ form:has([name=program][value=only]:checked) .extras .alone { display: inline; }
 /* The bar at the bottom already has this button. */
 .has-bar .order-side > .btn { display: none; }
 .prose p { margin-top: 0.875rem; max-width: 44rem; }
+.read > * { max-width: 44rem; }
+.read h2 { margin: 2rem 0 0.5rem; }
+.read > h2:first-child { margin-top: 0; }
+.scheme { margin: 0; }
+.scheme figcaption { margin-top: 0.5rem; }
+.scheme + .quiet { margin-top: 0.5rem; }
+.read > .quiet + .prices { margin-top: 0.75rem; }
 .inside h3 { margin: 1.5rem 0 0.25rem; }
 .chart-block { margin-top: 1.5rem; }
 .chart { display: block; width: 100%; max-width: 34rem; margin-top: 1rem; }
